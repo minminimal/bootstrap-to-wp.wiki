@@ -62,6 +62,8 @@ Wp_register_script( 'handle name for Javascript ie html5_shiv', 'link of script.
 
 wp_enqueue_script (NOTE the singularity.. NOT wp_enqueue_scriptS) is similar to wp_enqueue_style. Whats different is that we need the jquery dependency to load first as well as footer **true**. 
 
+Remember to go back to **footer.php** and include `<?php wp_footer(); ?>` before the end of the body tag `</body>` so that our functions can load if they're supposed to load at footer. 
+
 Yay done with styling and javascript.. now onward to **navigation**! 
 
 
