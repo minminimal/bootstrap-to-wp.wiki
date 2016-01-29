@@ -1,10 +1,10 @@
-To disable the showing of the WP Admin bar,
+In **function.php**... To disable the showing of the WP Admin bar,
 
            // Hide WP Admin Bar 
            add_filter('show_admin_bar', '__return_false');
 
 
-Now 
+Now to enable the function of custom menu!
 
 
             // Enable Custom Menu
