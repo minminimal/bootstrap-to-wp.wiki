@@ -1,7 +1,7 @@
 To disable the showing of the WP Admin bar,
 
-// Hide WP Admin Bar 
-add_filter('show_admin_bar', '__return_false');
+           // Hide WP Admin Bar 
+           add_filter('show_admin_bar', '__return_false');
 
 
 Now 
@@ -13,8 +13,8 @@ Now
             // Register new menus using register_nav_menu function in WP codex
             // identifier for menu => header menu
             // let the info appear at the backend of our site
-            function register_theme_menus() {
-	    register_nav_menus(
+               function register_theme_menus() {
+	        register_nav_menus(
 		array(
 			'header-menu'=>__('Header Menu')
 			)
