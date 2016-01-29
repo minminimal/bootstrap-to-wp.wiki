@@ -13,6 +13,7 @@ Now
             // Register new menus using register_nav_menu function in WP codex
             // identifier for menu => header menu
             // let the info appear at the backend of our site
+
                function register_theme_menus() {
 	        register_nav_menus(
 		array(
